@@ -9,4 +9,6 @@ Colab notebook: GPU lattice-Boltzmann ([XLB](https://github.com/Autodesk/XLB)) w
 - Settings validated on a sphere at Re = 100: Cd within about -5% to +6% of the published 1.09, reported as a range from two reference-speed normalisations.
 - Only the sphere at Re ~100 is validated. Other shapes and higher Re are not; use for comparing design variants.
 
-Click the badge above (or open `xlb_stl_windtunnel.ipynb` in Colab) with a GPU runtime (Runtime > Change runtime type > GPU) (T4 is enough at the default resolution, ~15 min per run).
+Two modes (`MODE` in the settings cell): `"fast"` (default, 20 cells across the model, stops when Cd settles, a few minutes) and `"final"` (30 cells, empty-tunnel control, full steps, ~30 min on a T4).
+
+Click the badge above (or open `xlb_stl_windtunnel.ipynb` in Colab) with a GPU runtime (Runtime > Change runtime type > GPU) (T4 is enough).
